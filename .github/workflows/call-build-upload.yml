@@ -75,7 +75,7 @@ jobs:
             ~/.cargo/git/db/
           key: ${{ matrix.target }}-cargo-${{ hashFiles('**/Cargo.lock') }}
       - uses: dtolnay/rust-toolchain@stable
-      - uses: taiki-e/setup-cross-toolchain-action@12b7ad4acfa95a1476779d6c06699b96ec1691f8 # v1.42.0
+      - uses: taiki-e/setup-cross-toolchain-action@badc3f6f9c8610857f621ec458a1507c54bf4484 # v1.44.1
         if: startsWith(matrix.os, 'ubuntu')
         with:
           target: ${{ matrix.target }}
